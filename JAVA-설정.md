@@ -10,7 +10,7 @@ JAVA_HOME
 
 C:\Program Files\Java\jdk1.8.0_141
 
-path
+path(추가)
 
-%JAVA_HOME%\bin(추가)
+%JAVA_HOME%\bin
 
